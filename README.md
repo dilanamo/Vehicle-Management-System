@@ -49,8 +49,8 @@ java Main
 
 ## E. Reflection Section
 
-Inheritance simplified the design by allowing common attributes (`brand`, `year`) and behavior (`displayInfo`) to be defined once in the `Vehicle` superclass. Subclasses only needed to implement their unique engine behaviors and additional fields, reducing code duplication and making the system easier to extend.
+Inheritance made the code simpler because brand and year were written only once in the Vehicle class, and all subclasses inherited them. This reduced duplication.
 
-Method overriding was essential for customizing behavior: each vehicle type can start and stop its engine differently while the main program treats them uniformly through the `Vehicle` reference. This polymorphism makes the array-based processing clean and extensible.
+Method overriding allowed each vehicle to have its own engine start and stop behavior. The car, motorcycle, and truck print different messages even though the method names are the same.
 
-Challenges with `protected` and default access modifiers included deciding the right visibility for fields. Using `protected` for `brand` and `year` allowed subclasses to access them directly in overridden methods, but required care to avoid breaking encapsulation. Private fields with getters provided safer encapsulation for subclass-specific data and the driver association. Handling null drivers safely was also important to prevent `NullPointerException`.
+I used protected for brand and year so subclasses could access them. Other fields I left private. At first I was confused about the difference, but it became clearer after testing. I also had to add a null check for the driver so the program wouldn’t crash if no driver was assigned.
