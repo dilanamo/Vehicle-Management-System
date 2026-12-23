@@ -45,7 +45,7 @@ java Main
 
 ## D. Screenshots
 
-![Program Output](docs/screenshots/output.png)
+![Program Output](docs/screenshots/screenshots.png)
 
 ## E. Reflection Section
 
