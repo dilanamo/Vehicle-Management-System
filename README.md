@@ -22,3 +22,10 @@ Vehicle (abstract)
 └── Truck
 
 Driver (associated with Vehicle)
+
+## C. Instructions to Compile and Run
+
+```bash
+cd src
+javac *.java
+java Main
